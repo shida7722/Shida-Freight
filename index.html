@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SA Freight — Global Freight Command</title>
+    <meta
+      name="description"
+      content="SA Freight runs air charter, deep-sea ocean, cross-border road and licensed customs as one accountable global freight network."
+    />
+    <meta property="og:title" content="SA Freight — Global Freight Command" />
+    <meta
+      property="og:description"
+      content="Air charter, deep-sea ocean, cross-border road and licensed customs — orchestrated on one unified operating desk."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header id="sa-header" class="sa-header" data-testid="sa-header">
+      <div class="sa-header-inner">
+        <button
+          type="button"
+          class="sa-brand-btn"
+          data-scroll-target="top"
+          aria-label="SA Freight Home"
+        >
+          <svg
+            viewBox="0 0 76 32"
+            fill="none"
+            class="sa-monogram"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 6h22v6H10v3h16v11H4v-6h16v-3H4V6z"
+              fill="currentColor"
+            />
+            <path
+              d="M36 26L46 6h8l10 20h-7l-2-4.5h-10L43 26h-7zm11.2-10h5.6L50 9.6 47.2 16z"
+              fill="currentColor"
+            />
+            <rect x="64" y="6" width="8" height="20" fill="#C83E1B" />
+          </svg>
+          <span class="sa-brand-sep" aria-hidden="true"></span>
+          <span class="sa-brand-label">SA FREIGHT</span>
+        </button>
+
+        <nav class="sa-header-nav" aria-label="Primary Navigation">
+          <a
+            href="#top"
+            class="sa-header-link is-active"
+            data-nav-id="top"
+            data-scroll-target="top"
+          >
+            Network
+          </a>
+          <a
+            href="#about"
+            class="sa-header-link"
+            data-nav-id="about"
+            data-scroll-target="about"
+          >
+            Performance
+          </a>
+          <a
+            href="#services"
+            class="sa-header-link"
+            data-nav-id="services"
+            data-scroll-target="services"
+          >
+            Services
+          </a>
+          <a
+            href="#contact"
+            class="sa-header-link"
+            data-nav-id="contact"
+            data-scroll-target="contact"
+          >
+            Contact
+          </a>
+        </nav>
+
+        <button
+          type="button"
+          class="sa-quote-cta"
+          data-open-quote
+          data-testid="header-quote-btn"
+        >
+          Request Quote
+        </button>
+      </div>
+    </header>
+
+    <div class="sa-top-progress" aria-hidden="true">
+      <div id="top-progress-fill" class="sa-top-progress-fill"></div>
+    </div>
+
+    <aside
+      id="side-scroll-rail"
+      class="sa-side-rail"
+      data-testid="side-scroll-rail"
+      aria-label="Section Milestones"
+    >
+      <div class="sa-rail-track">
+        <button
+          type="button"
+          class="sa-rail-item is-active"
+          data-rail-id="top"
+          data-scroll-target="top"
+          aria-label="Jump to Network"
+        >
+          <span class="sa-rail-label">01 · Network</span>
+          <span class="sa-rail-dot" aria-hidden="true"></span>
+        </button>
+        <button
+          type="button"
+          class="sa-rail-item"
+          data-rail-id="about"
+          data-scroll-target="about"
+          aria-label="Jump to Performance"
+        >
+          <span class="sa-rail-label">02 · Performance</span>
+          <span class="sa-rail-dot" aria-hidden="true"></span>
+        </button>
+        <button
+          type="button"
+          class="sa-rail-item"
+          data-rail-id="services"
+          data-scroll-target="services"
+          aria-label="Jump to Services"
+        >
+          <span class="sa-rail-label">03 · Services</span>
+          <span class="sa-rail-dot" aria-hidden="true"></span>
+        </button>
+        <button
+          type="button"
+          class="sa-rail-item"
+          data-rail-id="contact"
+          data-scroll-target="contact"
+          aria-label="Jump to Contact"
+        >
+          <span class="sa-rail-label">04 · Contact</span>
+          <span class="sa-rail-dot" aria-hidden="true"></span>
+        </button>
+      </div>
+    </aside>
+
+    <main>
+      <section id="top" class="hwrap">
+        <div id="hero-stage" class="hero">
+          <div id="hero-globe-wrap" class="globe">
+            <canvas
+              id="globe"
+              data-testid="globe-canvas"
+              aria-label="3D Freight Route Globe"
+            ></canvas>
+          </div>
+
+          <div id="hero-copy" class="copy">
+            <nav class="vnav ent" aria-label="Hero Quick Links">
+              <a href="#about" data-scroll-target="about">PERFORMANCE</a>
+              <a href="#services" data-scroll-target="services">SERVICES</a>
+              <a href="#contact" data-scroll-target="contact">DISPATCH</a>
+            </nav>
+
+            <p class="over ent">GLOBAL FREIGHT COMMAND</p>
+
+            <h1>
+              <span class="line"><span class="gl">EVERY PORT</span></span>
+              <span class="line"><span class="gl">EVERY BORDER</span></span>
+              <span class="line"><span class="gl">DELIVERED</span></span>
+            </h1>
+
+            <p class="lede ent">
+              Air charter, deep-sea ocean, cross-border road and licensed customs —
+              orchestrated on one unified operating desk.
+            </p>
+
+            <div class="btns ent">
+              <button
+                type="button"
+                class="btn p"
+                data-open-quote
+                data-testid="hero-quote-btn"
+              >
+                BOOK A SHIPMENT
+              </button>
+              <a
+                href="#services"
+                class="btn s"
+                data-scroll-target="services"
+              >
+                EXPLORE SERVICES
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div id="horizon-glow" class="glow-layer" aria-hidden="true">
+        <div class="glow-arc"></div>
+      </div>
+
+      <section id="about" class="stats">
+        <div class="stats-inner">
+          <div class="stats-pin">
+            <div
+              id="stats-ph"
+              class="stats-ph"
+              role="img"
+              aria-label="Top-down container port terminal with gantry cranes and moored vessel"
+            ></div>
+
+            <h2 class="big">
+              <span>PRECISION</span>
+              <span>CARGO.</span>
+              <span>ACCOUNTABLE</span>
+              <span>FROM GATE</span>
+              <span>TO BERTH.</span>
+            </h2>
+          </div>
+
+          <div class="stats-col">
+            <div class="intro">
+              <p>
+                Every vessel berth, priority air charter, rail handoff and customs
+                clearance lives inside one continuous ledger at SA Freight.
+              </p>
+              <p>
+                Regional port desks in Rotterdam, Lagos, Santos and Singapore
+                coordinate exception management directly with terminal operators
+                around the clock.
+              </p>
+              <div class="stats-links">
+                <a
+                  href="#services"
+                  class="stats-link"
+                  data-scroll-target="services"
+                >
+                  Explore Services →
+                </a>
+                <a
+                  href="#top"
+                  class="stats-link"
+                  data-scroll-target="top"
+                >
+                  View Network Globe ↑
+                </a>
+              </div>
+            </div>
+
+            <ul class="nums">
+              <li>
+                <span class="num-val" data-target="3400" data-fmt="int-space-plus">
+                  3 400+
+                </span>
+                <span class="num-cap">Weekly Container Moves Cleared</span>
+              </li>
+              <li>
+                <span class="num-val" data-target="99.1" data-fmt="dec1-pct">
+                  99.1%
+                </span>
+                <span class="num-cap">Schedule Reliability Across Primary Corridors</span>
+              </li>
+              <li>
+                <span class="num-val" data-target="74" data-fmt="int-plus">
+                  74+
+                </span>
+                <span class="num-cap">Direct Maritime &amp; Air Gateway Terminals</span>
+              </li>
+              <li>
+                <span class="num-val" data-target="14" data-fmt="int-plus">
+                  14+
+                </span>
+                <span class="num-cap">Years Operating Unified Global Trade Desks</span>
+              </li>
+              <li>
+                <span class="num-val">24/7</span>
+                <span class="num-cap">Live Customs &amp; Exception Control Tower</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="track">
+        <div id="services-scene" class="scene">
+          <p id="giant-letters" class="giant" aria-hidden="true">OUR SERVICES</p>
+
+          <div id="three-host" class="svc-canvas-wrap"></div>
+
+          <div id="spd" class="spd" aria-hidden="true">00 KM/H</div>
+
+          <div class="band">
+            <div id="strip" class="strip">
+              <div class="lead">
+                <h2>
+                  <span>ONE OPERATING</span>
+                  <span>SYSTEM FOR</span>
+                  <span>WORLD TRADE.</span>
+                </h2>
+                <p>
+                  From terminal crane release to bonded inland rail and priority
+                  air charters, SA Freight executes complex multi-modal legs under
+                  one bill of control.
+                </p>
+                <p>
+                  Explore the five core freight pillars keeping critical supply
+                  chains synchronized across continents.
+                </p>
+              </div>
+
+              <div id="cards" class="cards">
+                <article class="card">
+                  <div>
+                    <div class="card-top">
+                      <span class="card-idx">01</span>
+                      <span class="card-tag">FCL / LCL</span>
+                    </div>
+                    <svg
+                      viewBox="0 0 38 38"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      class="card-ico"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 24l4 7h20l4-7-14-5-14 5z" />
+                      <path d="M12 19V11h14v8" />
+                      <path d="M16 11V7h6v4" />
+                    </svg>
+                    <h3>
+                      <span>OCEAN</span>
+                      <span>CORRIDORS</span>
+                    </h3>
+                  </div>
+                  <p>
+                    Contracted deep-sea FCL blocks, consolidated LCL sailings and
+                    port-pair slot guarantees across major maritime trade lanes.
+                  </p>
+                </article>
+
+                <article class="card">
+                  <div>
+                    <div class="card-top">
+                      <span class="card-idx">02</span>
+                      <span class="card-tag">NFO / CHARTER</span>
+                    </div>
+                    <svg
+                      viewBox="0 0 38 38"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      class="card-ico"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 21l30-11-9 20-5-7-16-2z" />
+                      <path d="M20 23l-4 7v-8" />
+                    </svg>
+                    <h3>
+                      <span>PRIORITY</span>
+                      <span>AIR CARGO</span>
+                    </h3>
+                  </div>
+                  <p>
+                    Next-flight-out uplift, tarmac supervision and dedicated
+                    wide-body charters built for urgent industrial cargo.
+                  </p>
+                </article>
+
+                <article class="card">
+                  <div>
+                    <div class="card-top">
+                      <span class="card-idx">03</span>
+                      <span class="card-tag">LICENSED DESK</span>
+                    </div>
+                    <svg
+                      viewBox="0 0 38 38"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      class="card-ico"
+                      aria-hidden="true"
+                    >
+                      <rect x="7" y="6" width="24" height="26" rx="2" />
+                      <path d="M13 14h12M13 20h12M13 26h7" />
+                    </svg>
+                    <h3>
+                      <span>CUSTOMS &amp;</span>
+                      <span>COMPLIANCE</span>
+                    </h3>
+                  </div>
+                  <p>
+                    Automated tariff classification, bonded transit filings and
+                    pre-arrival customs clearance before vessels touch berth.
+                  </p>
+                </article>
+
+                <article class="card">
+                  <div>
+                    <div class="card-top">
+                      <span class="card-idx">04</span>
+                      <span class="card-tag">PORT TO RAIL</span>
+                    </div>
+                    <svg
+                      viewBox="0 0 38 38"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      class="card-ico"
+                      aria-hidden="true"
+                    >
+                      <rect x="4" y="11" width="20" height="13" />
+                      <path d="M24 15h6l4 4v5h-10V15z" />
+                      <circle cx="10" cy="27" r="3" />
+                      <circle cx="29" cy="27" r="3" />
+                    </svg>
+                    <h3>
+                      <span>INTERMODAL</span>
+                      <span>DRAYAGE</span>
+                    </h3>
+                  </div>
+                  <p>
+                    Direct chassis dispatch from port gate to inland rail ramps
+                    and regional fulfillment depots with live GPS seal tracking.
+                  </p>
+                </article>
+
+                <article class="card">
+                  <div>
+                    <div class="card-top">
+                      <span class="card-idx">05</span>
+                      <span class="card-tag">OOG / BREAKBULK</span>
+                    </div>
+                    <svg
+                      viewBox="0 0 38 38"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      class="card-ico"
+                      aria-hidden="true"
+                    >
+                      <path d="M6 30h26M11 30V10h16v20" />
+                      <path d="M19 6v24M11 16h16" />
+                    </svg>
+                    <h3>
+                      <span>HEAVY-LIFT</span>
+                      <span>PROJECTS</span>
+                    </h3>
+                  </div>
+                  <p>
+                    Engineered rigging, out-of-gauge flat-rack handling and route
+                    surveys for energy, maritime and heavy plant equipment.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div id="spill" class="spill" aria-hidden="true">
+            <span class="spill-label">SA Freight Capabilities</span>
+            <div class="strip-bar">
+              <div id="strip-bar-fill" class="strip-bar-fill"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="sa-footer" data-testid="sa-footer">
+      <div class="sa-footer-inner">
+        <div class="sa-footer-top">
+          <div>
+            <div class="sa-footer-brand">
+              <svg
+                viewBox="0 0 76 32"
+                fill="none"
+                class="sa-monogram"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 6h22v6H10v3h16v11H4v-6h16v-3H4V6z"
+                  fill="currentColor"
+                />
+                <path
+                  d="M36 26L46 6h8l10 20h-7l-2-4.5h-10L43 26h-7zm11.2-10h5.6L50 9.6 47.2 16z"
+                  fill="currentColor"
+                />
+                <rect x="64" y="6" width="8" height="20" fill="#C83E1B" />
+              </svg>
+              <span class="sa-footer-brand-tag">MARITIME · AIR · INTERMODAL</span>
+            </div>
+            <h2 class="sa-footer-title">
+              READY TO DISPATCH<br />
+              ACROSS ANY CORRIDOR.
+            </h2>
+          </div>
+
+          <div class="sa-footer-cta-col">
+            <p class="sa-footer-desc">
+              Speak directly with an SA Freight routing specialist or submit
+              container specifications for an immediate corridor allocation.
+            </p>
+            <button
+              type="button"
+              class="sa-footer-cta-btn"
+              data-open-quote
+              data-testid="footer-quote-btn"
+            >
+              Book a Shipment
+            </button>
+          </div>
+        </div>
+
+        <div class="sa-footer-grid">
+          <div class="sa-footer-hubs-col">
+            <div class="sa-footer-col-label">PORT COMMAND HUBS</div>
+            <div class="sa-hubs-grid">
+              <div class="sa-hub-card">
+                <div class="sa-hub-code">NLRTM</div>
+                <div class="sa-hub-name">ROTTERDAM</div>
+                <div class="sa-hub-region">North Sea Gateway</div>
+              </div>
+              <div class="sa-hub-card">
+                <div class="sa-hub-code">NGLOS</div>
+                <div class="sa-hub-name">LAGOS</div>
+                <div class="sa-hub-region">West Africa Hub</div>
+              </div>
+              <div class="sa-hub-card">
+                <div class="sa-hub-code">BRSSZ</div>
+                <div class="sa-hub-name">SANTOS</div>
+                <div class="sa-hub-region">South Atlantic Terminal</div>
+              </div>
+              <div class="sa-hub-card">
+                <div class="sa-hub-code">SGSIN</div>
+                <div class="sa-hub-name">SINGAPORE</div>
+                <div class="sa-hub-region">Malacca Strait Relay</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sa-footer-nav-col">
+            <div class="sa-footer-col-label">NAVIGATION</div>
+            <ul class="sa-footer-nav-list">
+              <li>
+                <a href="#top" class="sa-footer-nav-link" data-scroll-target="top">
+                  Network
+                </a>
+              </li>
+              <li>
+                <a href="#about" class="sa-footer-nav-link" data-scroll-target="about">
+                  Performance
+                </a>
+              </li>
+              <li>
+                <a href="#services" class="sa-footer-nav-link" data-scroll-target="services">
+                  Services
+                </a>
+              </li>
+              <li>
+                <a href="#contact" class="sa-footer-nav-link" data-scroll-target="contact">
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sa-footer-tower-col">
+            <div class="sa-footer-col-label">GLOBAL CONTROL TOWER</div>
+            <div class="sa-footer-contact-list">
+              <a href="mailto:dispatch@safreight.example" class="sa-footer-mail">
+                dispatch@safreight.example
+              </a>
+              <span class="sa-footer-phone">+31 10 555 0194 · Desk 24/7</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sa-footer-bottom">
+          <span>SA FREIGHT GROUP · GLOBAL LOGISTICS OPERATING DESK</span>
+          <span>ROTTERDAM · LAGOS · SANTOS · SINGAPORE</span>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      id="quote-modal"
+      class="sa-modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="quote-modal-title"
+      data-testid="quote-modal"
+      hidden
+    >
+      <div class="sa-modal-dialog">
+        <div class="sa-modal-header">
+          <div>
+            <div class="sa-modal-kicker">SA FREIGHT DISPATCH DESK</div>
+            <h3 id="quote-modal-title" class="sa-modal-title">BOOK A SHIPMENT</h3>
+          </div>
+          <button
+            type="button"
+            class="sa-modal-close"
+            data-close-quote
+            aria-label="Close modal"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <form id="quote-form" class="sa-modal-form" novalidate>
+          <div>
+            <span class="sa-field-label">TRANSPORT MODE</span>
+            <div class="sa-mode-grid">
+              <button
+                type="button"
+                class="sa-mode-btn is-selected"
+                data-mode-btn="Ocean FCL / LCL"
+              >
+                Ocean FCL / LCL
+              </button>
+              <button
+                type="button"
+                class="sa-mode-btn"
+                data-mode-btn="Priority Air Charter"
+              >
+                Priority Air Charter
+              </button>
+              <button
+                type="button"
+                class="sa-mode-btn"
+                data-mode-btn="Intermodal Drayage"
+              >
+                Intermodal Drayage
+              </button>
+              <button
+                type="button"
+                class="sa-mode-btn"
+                data-mode-btn="Customs Clearance"
+              >
+                Customs Clearance
+              </button>
+            </div>
+          </div>
+
+          <div class="sa-two-col">
+            <div>
+              <label for="quote-origin" class="sa-field-label">ORIGIN HUB</label>
+              <select id="quote-origin" class="sa-select">
+                <option value="ROTTERDAM (NLRTM)">ROTTERDAM (NLRTM)</option>
+                <option value="LAGOS (NGLOS)">LAGOS (NGLOS)</option>
+                <option value="SANTOS (BRSSZ)">SANTOS (BRSSZ)</option>
+                <option value="SINGAPORE (SGSIN)">SINGAPORE (SGSIN)</option>
+              </select>
+            </div>
+            <div>
+              <label for="quote-destination" class="sa-field-label">DESTINATION HUB</label>
+              <select id="quote-destination" class="sa-select">
+                <option value="SINGAPORE (SGSIN)">SINGAPORE (SGSIN)</option>
+                <option value="ROTTERDAM (NLRTM)">ROTTERDAM (NLRTM)</option>
+                <option value="LAGOS (NGLOS)">LAGOS (NGLOS)</option>
+                <option value="SANTOS (BRSSZ)">SANTOS (BRSSZ)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="quote-cargo" class="sa-field-label">
+              CARGO SPECIFICATION (CONTAINERS / WEIGHT)
+            </label>
+            <input
+              id="quote-cargo"
+              type="text"
+              class="sa-input"
+              value="2x 40ft HC · 38,400 kg"
+            />
+          </div>
+
+          <div>
+            <label for="quote-email" class="sa-field-label">DISPATCH CONTACT EMAIL</label>
+            <input
+              id="quote-email"
+              type="email"
+              class="sa-input"
+              placeholder="logistics@company.com"
+            />
+          </div>
+
+          <p
+            id="quote-error"
+            class="sa-modal-error"
+            data-testid="quote-error"
+            hidden
+          ></p>
+
+          <div class="sa-modal-actions">
+            <button
+              type="button"
+              class="sa-modal-cancel"
+              data-close-quote
+            >
+              Cancel
+            </button>
+            <button
+              type="submit"
+              class="sa-modal-submit"
+              data-testid="quote-submit"
+            >
+              Submit Dispatch Request
+            </button>
+          </div>
+        </form>
+
+        <div
+          id="quote-confirmation"
+          class="sa-modal-confirm"
+          data-testid="quote-confirmation"
+          hidden
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="sa-modal-confirm-icon"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+          <div id="quote-ref" class="sa-modal-ref">DISPATCH LOGGED · SA-2026-1000</div>
+          <h4 class="sa-modal-confirm-title">ALLOCATION DESK ASSIGNED</h4>
+          <p id="quote-confirm-copy" class="sa-modal-confirm-copy"></p>
+          <button
+            type="button"
+            class="sa-modal-return"
+            data-close-quote
+          >
+            Return to Network
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
